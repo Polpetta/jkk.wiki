@@ -23,8 +23,8 @@ Description:
 ```
 
 Note that currently, the build status can only be `building` or `completed`. In
-future version, this behavoir will be improved to return the exact build status
-(contemplating faliure, success, etc).
+future versions, this behavior will be improved to return the exact build status
+(contemplating failure, success, etc).
 
 ## FAQ
 
